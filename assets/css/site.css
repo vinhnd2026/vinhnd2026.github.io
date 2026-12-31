@@ -32,12 +32,10 @@ section[id]{scroll-margin-top:130px}
 
 /* Header */
 header.site{position:sticky;top:0;z-index:100;background:var(--olive);color:var(--cream)}
-.bar{max-width:1280px;margin:0 auto;padding:20px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.bar{max-width:1280px;margin:0 auto;padding:16px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .brand{display:flex;align-items:center;gap:16px;min-height:44px}
-.brand-logo{width:64px;height:64px;border-radius:50%;object-fit:cover}
-.brand-txt{display:flex;flex-direction:column;line-height:1.15}
+.brand-logo{width:56px;height:56px}
 .wordmark{font-family:var(--serif);font-size:30px;font-weight:700;color:var(--cream)}
-.tagline{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--cream);opacity:.85}
 .head-actions{display:flex;align-items:center;gap:8px}
 nav.main{display:flex;align-items:center;gap:6px}
 nav.main>a,.drop-btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 14px;font-size:15px;letter-spacing:.06em;color:var(--cream);background:none;border:0;font-family:inherit;cursor:pointer;touch-action:manipulation}
@@ -49,19 +47,9 @@ nav.main>a:hover,.drop-btn:hover{color:#e8cfa3}
 .drop-col ul{list-style:none;margin:0;padding:0}
 .drop-col a{display:block;padding:7px 8px;font-size:14.5px;min-height:36px}
 .drop-col a:hover{background:var(--cream);color:var(--olive);font-weight:600}
-.icon-btn,.burger{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;background:none;border:1px solid rgba(245,239,227,.45);border-radius:50%;color:var(--cream);cursor:pointer;touch-action:manipulation}
-.icon-btn:hover,.burger:hover{background:var(--olive-deep)}
+.burger{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;background:none;border:1px solid rgba(245,239,227,.45);border-radius:50%;color:var(--cream);cursor:pointer;touch-action:manipulation}
+.burger:hover{background:var(--olive-deep)}
 .burger{display:none;border:0;border-radius:0}
-.search-panel{background:var(--white);border-bottom:1px solid var(--line);color:var(--ink)}
-.search-panel[hidden]{display:none}
-.search-inner{max-width:940px;margin:0 auto;padding:26px 20px 30px}
-.search-inner label{display:block;font-family:var(--serif);font-size:22px;color:var(--olive);margin-bottom:12px}
-.search-inner input{width:100%;min-height:52px;padding:12px 16px;font:inherit;font-size:16px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:0}
-.search-results{list-style:none;margin:14px 0 0;padding:0}
-.search-results a{display:flex;justify-content:space-between;gap:16px;padding:12px 10px;border-bottom:1px solid var(--line);min-height:48px;align-items:center}
-.search-results a:hover{background:var(--cream)}
-.search-results .k{font-size:13px;color:var(--muted);white-space:nowrap}
-.search-empty{color:var(--muted);margin:14px 0 0}
 
 /* Hero */
 .hero{position:relative;height:600px;overflow:hidden;background:var(--olive-deep)}
@@ -140,7 +128,7 @@ nav.main>a:hover,.drop-btn:hover{color:#e8cfa3}
 .recent{margin-top:56px}
 .recent-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .sidebar{background:var(--tan-dark);color:var(--cream);padding:36px 30px;text-align:center}
-.side-logo{width:104px;height:104px;border-radius:50%;object-fit:cover;margin:0 auto 18px}
+.side-logo{width:104px;height:104px;margin:0 auto 18px}
 .sidebar h2{color:var(--cream);font-size:28px;margin:0 0 14px}
 .sidebar p{margin:0 0 26px;font-size:15px;text-align:left}
 .sidebar h3{font-family:var(--sans);color:var(--cream);font-size:12px;letter-spacing:.22em;text-transform:uppercase;margin:0 0 12px;padding-top:24px;border-top:1px solid rgba(245,239,227,.4);text-align:left}
@@ -172,7 +160,7 @@ footer.site{background:var(--olive);color:var(--cream);padding:70px 20px 34px}
 }
 @media (max-width:860px){
   .bar{padding:14px 20px}
-  .brand-logo{width:52px;height:52px}
+  .brand-logo{width:48px;height:48px}
   .wordmark{font-size:25px}
   .burger{display:inline-flex}
   nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--olive);flex-direction:column;align-items:stretch;padding:10px 20px 22px;gap:2px;max-height:calc(100vh - 84px);overflow:auto}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="VinhHSK">
+  <circle cx="60" cy="60" r="56" fill="#3a453c"/>
+  <circle cx="60" cy="60" r="53" fill="none" stroke="#f5efe3" stroke-width="3"/>
+  <circle cx="82" cy="36" r="9" fill="#d9a960"/>
+  <path d="M20 82 L45 44 L59 63 L70 50 L100 82" fill="none" stroke="#f5efe3" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M60 96 C52 89 68 85 60 78 C54 73 62 69 60 63" fill="none" stroke="#d9a960" stroke-width="5" stroke-linecap="round"/>
+</svg>
