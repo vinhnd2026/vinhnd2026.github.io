@@ -39,7 +39,7 @@ header.site{position:sticky;top:0;z-index:100;color:var(--cream);border-bottom:2
 .bar{max-width:1280px;margin:0 auto;padding:16px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .brand{display:flex;align-items:center;gap:14px;min-height:44px}
 .brand-logo{width:56px;height:56px}
-.wordmark-img{height:46px;width:auto}
+.wordmark-img{height:35px;width:auto}
 .head-actions{display:flex;align-items:center;gap:8px}
 nav.main{display:flex;align-items:center;gap:6px}
 nav.main>a,.drop-btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 14px;font-size:15px;letter-spacing:.06em;color:var(--cream);background:none;border:0;font-family:inherit;cursor:pointer;touch-action:manipulation}
@@ -181,7 +181,7 @@ footer.site{color:var(--cream);padding:70px 20px 34px;border-top:2px solid #a67c
 @media (max-width:860px){
   .bar{padding:14px 20px}
   .brand-logo{width:48px;height:48px}
-  .wordmark-img{height:36px}
+  .wordmark-img{height:29px}
   .burger{display:inline-flex}
   nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--olive);flex-direction:column;align-items:stretch;padding:10px 20px 22px;gap:2px;max-height:calc(100vh - 84px);overflow:auto}
   nav.main.open{display:flex}
