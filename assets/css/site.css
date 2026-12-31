@@ -141,6 +141,27 @@ nav.main>a:hover,.drop-btn:hover{color:#e8cfa3}
 .lb-btn:hover{background:var(--tan-dark)}
 .lb-x{position:absolute;top:18px;right:18px}
 
+/* Trang 404 */
+.btn-ghost{background:transparent;color:var(--olive);border:1px solid var(--tan-dark)}
+.btn-ghost:hover{background:var(--olive);color:var(--cream)}
+.nf{width:min(1180px,calc(100% - 40px));margin:56px auto 8px;display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);background:var(--white)}
+.nf-card{padding:52px 48px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.nf-num{font-family:var(--serif);font-size:110px;font-weight:800;line-height:1;color:var(--tan);margin:0 0 6px}
+.nf-card h1{font-size:42px;line-height:1.15;margin:0 0 16px}
+.nf-card p{margin:0 0 28px;max-width:46ch}
+.nf-actions{display:flex;flex-wrap:wrap;gap:14px}
+.nf-img{min-height:460px}
+.nf-img img{width:100%;height:100%;object-fit:cover}
+.nf-dests .album-grid{grid-template-columns:repeat(4,1fr)}
+.nf-study{padding-bottom:88px;padding-top:56px}
+.nf-study-panel{background:var(--olive);color:var(--cream);padding:40px 42px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.nf-study-panel h2{color:var(--cream);font-size:28px;margin:0 0 12px}
+.nf-study-panel p{margin:0}
+.nf-study-links{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.nf-study-link{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--cream);text-decoration:underline;text-underline-offset:4px}
+.nf-study-link:hover{color:#e8cfa3}
+.nf-study-links .btn{margin-bottom:8px}
+
 footer.site{color:var(--cream);padding:70px 20px 34px;border-top:2px solid #a67c4a;
   background:
     radial-gradient(rgba(245,239,227,.028) 1px,transparent 1.4px) 0 0/9px 9px,
@@ -183,6 +204,13 @@ footer.site{color:var(--cream);padding:70px 20px 34px;border-top:2px solid #a67c
   .recent-grid{grid-template-columns:1fr}
   .foot-grid{grid-template-columns:1fr;gap:36px}
   .section{padding-top:52px}
+  .nf{grid-template-columns:1fr;margin-top:36px}
+  .nf-card{padding:36px 26px}
+  .nf-num{font-size:84px}
+  .nf-card h1{font-size:34px}
+  .nf-img{min-height:0;aspect-ratio:16/10;order:-1}
+  .nf-dests .album-grid{grid-template-columns:1fr 1fr}
+  .nf-study-panel{grid-template-columns:1fr;padding:32px 26px;gap:24px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
